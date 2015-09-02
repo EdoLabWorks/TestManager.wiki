@@ -6,6 +6,6 @@ Test results are logged using XML file in DataGrid table for quick viewing. A My
 
 A web debug tool can also access the test manager starting the test program and acquiring the results. 
 
-![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager.png)
+![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager2.png)
 
 This project is based on WPF using C#.
