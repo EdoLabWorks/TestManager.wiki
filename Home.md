@@ -1,10 +1,10 @@
 A basic test manager framework that you can easily used in any lab test or validation testing.
 
-Instrument drivers can be easily added for remote control operations.
+Instrument drivers or any external libraries can be easily added for remote control operations.
 
-Test results are logged using XML file in DataGrid table for quick viewing. A MySQL database system can also be used to save the test result.
+Test results are logged using MySQL database.
 
-A web debug tool can also access the test manager starting the test program and acquiring the results. 
+A web interface can also be used to access the test manager from other networked PC. 
 
 ![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager2.png)
 
