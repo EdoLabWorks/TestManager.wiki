@@ -8,4 +8,8 @@ A web interface can also be used to access the test manager from other networked
 
 ![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager2.png)
 
+A typical test case is shown below.
+
+https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestSystemOverview.png
+
 This project is based on WPF using C#.
