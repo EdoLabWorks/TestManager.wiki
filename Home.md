@@ -8,7 +8,7 @@ A web interface can also be used to access the test manager through the local ar
 
 ![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager.png)
 
-A simple test system overview is shown below.
+A simple test system overview is shown here.
 
 ![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestSystemOverview.png)
 
