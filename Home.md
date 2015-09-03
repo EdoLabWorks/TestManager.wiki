@@ -1,15 +1,15 @@
-A basic test manager framework that you can easily used in any lab test or validation testing.
+A basic test manager framework that can be used in any lab test environment or validation testing.
 
 Instrument drivers or any external libraries can be easily added for remote control operations.
 
 Test results are logged using MySQL database.
 
-A web interface can also be used to access the test manager from other networked PC. 
+A web interface can also be used to access the test manager through the local area network. 
 
-![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager2.png)
+![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestManager.png)
 
-A typical test case is shown below.
+A simple test system overview is shown below.
 
-https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestSystemOverview.png
+![](https://github.com/EdoLabWorks/xedo-imgs/blob/master/TestSystemOverview.png)
 
 This project is based on WPF using C#.
